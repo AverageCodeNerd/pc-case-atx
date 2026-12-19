@@ -96,3 +96,8 @@ Fit rubber U-channel edge trim on the pass-through and CPU cut-out edges to prot
 - ATX specification 2.2: https://xdevs.com/doc/_PC_HW/Form_factors/atx2_2.pdf
 - ATX12V power supply design guide 2.2: https://xdevs.com/doc/xDevs.com/Neutron/pdf/ATX12V_PSDG_2_2_public_br2.pdf
 - Keystone cut-out size (14.9 × 19.2 mm): https://www.delock.de/infothek/Keystone_Modulabmessungen/keystone_kompatibilitaet_e.html
+
+## License
+
+© 2026 AverageCodeNerd. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+You can use, change, build and sell from this design as long as you credit AverageCodeNerd, link to the license and say if you made changes. Full text in `LICENSE`.
