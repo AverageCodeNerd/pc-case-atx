@@ -1,0 +1,2 @@
+body,rule,thickness_mm,k_factor,bend,angle_deg,direction,radius_mm,allowance_mm,length_mm,start_x_mm,start_y_mm,end_x_mm,end_y_mm,included_angle_deg
+"FrontFanBracket","CRS 1.0",1.000000000,0.440000000,1,90.000000000,up,1.000000000,2.261946711,427.000000000,138.130973355,-558.000000000,138.130973355,-131.000000000,90.000000000

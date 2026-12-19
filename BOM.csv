@@ -1,0 +1,50 @@
+category,part,qty,spec,notes
+Frame,2020 aluminium T-slot extrusion,4,565 mm,vertical posts; square cut
+Frame,2020 aluminium T-slot extrusion,4,460 mm,front-to-back rails (top and bottom)
+Frame,2020 aluminium T-slot extrusion,4,280 mm,side-to-side rails (top and bottom)
+Frame,2020 corner bracket,16,for 2020 slot 6,two per rail end
+Frame,M5x10 button head screw,32,ISO 7380,corner brackets
+Frame,M5 T-nut (slot 6),85,drop-in or slide-in,32 brackets + 53 panel screws
+Panels,M5x10 button head screw,35,ISO 7380,internal sheet parts to frame (floor/tray/rear/brackets)
+Panels,M5 thumbscrew,18,M5x10,FrontSkin 6 + RightSkin 6 + TopSkin 6 (tool-free removal)
+Sheet,MoboTray,1,CRS 1.0 mm,PCC-V2-01 / F01; blank 498 x 541.5; 2 bends; 14 cable tie slots
+Sheet,Floor,1,CRS 1.0 mm,PCC-V2-02; blank 318 x 498; flat
+Sheet,RearPanel,1,CRS 1.0 mm,PCC-V2-03; blank 320 x 565; flat
+Sheet,SlotLedge,1,CRS 1.0 mm,PCC-V2-04; blank 27.3 x 155; 1 bend
+Sheet,FrontFanBracket,1,CRS 1.0 mm,PCC-V2-05; blank 312.3 x 521.0; 1 bend
+Sheet,TopBracket,1,CRS 1.0 mm,PCC-V2-06; blank 318 x 478.5; 2 bends (both up)
+Sheet,Shroud,1,CRS 1.0 mm,PCC-V2-07; blank 396.8 x 581.5; 5 bends
+Sheet,HDDWall_L,1,CRS 1.0 mm,PCC-V2-08; blank 160 x 86.3; 1 bend
+Sheet,HDDWall_R,1,CRS 1.0 mm,PCC-V2-09; blank 160 x 86.3; 1 bend
+Sheet,FrontSkin,1,CRS 1.0 mm,PCC-V2-10 / F10; blank 353.8 x 598.8; 4 closed hems 16 mm; perforated
+Sheet,RightSkin,1,CRS 1.0 mm,PCC-V2-11 / F11; blank 531.8 x 595.8; 4 closed hems 16 mm
+Sheet,TopSkin,1,CRS 1.0 mm,PCC-V2-12 / F12; blank 353.8 x 531.8; 4 closed hems 16 mm; perforated; 110 x 28 I/O window
+Press-in,PEM CLS-M4-1 self-clinching nut,12,hole 5.4 mm,FrontFanBracket 3 + Shroud 9
+Press-in,PEM CLS-M3-1 self-clinching nut,11,hole 4.25 mm,HDD walls 2+2 + SlotLedge 7
+Press-in,PEM SO-M3-6 standoff,9,hole 4.2 mm,ATX motherboard standoffs on MoboTray
+Screws,M4x8 screw,12,ISO 7380,shroud/bracket to tray and floor
+Screws,M3x6 screw,15,ISO 7380,HDD walls 4 + slot ledge 3 + SSDs 8
+Screws,M3x5 thumbscrew,7,,expansion slot covers / cards
+Screws,6-32 UNC x 1/4 screw,4,,ATX PSU
+Screws,M3x5 screw,9,ISO 7380,motherboard to the M3 standoffs
+Screws,Fan screw,24,standard 140 mm fan screws,front 4x4 + rear 2x4 (top fans/radiator use their own M3/M4 screws)
+Glass,Tempered glass side panel,1,4 mm; 575 x 500; R10 corners; 4x dia 8 holes,order from a glass shop with sheet PCC-V2-F13
+Glass,Glass standoff + thumbscrew set,4,M5 or matching,
+Sheet,IOPlate,1,Aluminium 5052 1.5 mm,F14; 118 x 48 R4; flat; Ø16 button + 4 keystone cutouts 14.9 x 19.2; anodise or powder coat black
+Front I/O,M3x16 F-F hex standoff,4,brass,IOPlate to TopBracket (4x Ø3.4 holes)
+Front I/O,M3x5 low-head screw,4,ISO 7380,IOPlate to standoffs (under the top skin window)
+Front I/O,M3x6 screw,4,ISO 7380,standoffs to TopBracket from below (or M3 nut)
+Front I/O,Keystone USB-A 3.0 F-F coupler,2,standard keystone,
+Front I/O,Keystone USB-C F-F coupler,1,standard keystone,
+Front I/O,Keystone 3.5 mm audio F-F coupler,1,standard keystone,4-pole (headset)
+Front I/O,Internal cable: USB 3.0 19-pin header to 2x USB-A female,1,~50 cm,feeds the 2 USB-A keystones
+Front I/O,Internal cable: USB-C Key-A (front panel Type-E) header to USB-C,1,~50 cm,feeds the USB-C keystone
+Front I/O,Internal cable: HD audio header to 3.5 mm female,1,~50 cm,feeds the audio keystone
+Front I/O,Power button,1,16 mm momentary metal push button with LED,in IOPlate; wire to F_PANEL PWR + LED
+Filters,Magnetic dust filter mesh,1,cut to 162 x 468 mm R6,top; on the top skin over the perforation
+Filters,Magnetic dust filter mesh,1,cut to 274 x 308 mm R6,front; inside the front skin over the perforation
+Filters,Magnetic dust filter mesh,1,cut to 130 x 114 mm R6,bottom; under the floor PSU intake
+Cable,Rubber U-channel edge trim (grommet),2 m,for 1.0 mm sheet,cable pass-throughs + CPU cutout
+Cable,Velcro cable strap,10,~150 mm,through the tray tie slots
+Cable,Zip tie,20,2.5 mm wide,through the tray tie slots
+Other,Foot,4,dia 30 x 15 mm,rubber
